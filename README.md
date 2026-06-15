@@ -1,10 +1,5 @@
 # SQL Practice Report
 
-## Student Details
-- Name: Dhanushya S
-- Domain:Data Analystics
-- Internship Task: Week 2 SQL Practice
-
 ## Project Overview
 This repository contains the Week 2 SQL Practice Report completed using SQLBolt. The exercises cover fundamental SQL concepts and database operations through hands-on query execution and result analysis.
 
